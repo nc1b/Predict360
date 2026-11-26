@@ -78,7 +78,7 @@ export function ModelSection() {
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold text-amber-500 dark:text-amber-300">
-            <Trophy className="size-3.5" aria-hidden="true" /> Finalist · Veritas AI International High School Hackathon 2026
+            <Trophy className="size-3.5" aria-hidden="true" /> High Honors Winner · Veritas AI International High School Hackathon 2026
           </span>
           <Eyebrow><span className="mt-6 block">How we built the AI</span></Eyebrow>
           <h2 className="mt-3 text-balance bg-gradient-to-b from-foreground to-foreground/60 bg-clip-text text-4xl font-semibold tracking-[-0.035em] text-transparent md:text-5xl">
